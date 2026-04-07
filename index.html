@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NEXUS // Digital Media Hub</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Share+Tech+Mono&family=Rajdhani:wght@300;400;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+ 
+  <!-- Scanline overlay -->
+  <div class="scanlines"></div>
+  <!-- Particle grid background -->
+  <div class="grid-bg"></div>
+ 
+  <header>
+    <div class="header-inner">
+      <div class="logo">
+        <span class="logo-bracket">[</span>
+        <span class="logo-text">NEXUS</span>
+        <span class="logo-bracket">]</span>
+      </div>
+      <div class="header-sub">DIGITAL MEDIA HUB // v2.0.4</div>
+      <div class="status-bar">
+        <span class="dot pulse"></span>
+        <span>SYSTEM ONLINE</span>
+        <span class="sep">|</span>
+        <span id="clock">--:--:--</span>
+      </div>
+    </div>
+  </header>
+ 
+  <main>
+ 
+    <!-- ===== VIDEO SECTION ===== -->
+    <section class="media-section" id="sec-video">
+      <div class="section-label">
+        <span class="label-num">01</span>
+        <span class="label-title">// VIDEO_STREAM</span>
+      </div>
+ 
+      <div class="card card-video">
+        <div class="card-header">
+          <span class="card-icon">▶</span>
+          <span class="card-title">TRANSMISSION FEED</span>
+          <span class="card-tag">MP4 / WEBM</span>
+        </div>
+ 
+        <div class="video-wrapper" id="videoContainer">
+          <video
+            id="mainVideo"
+            controls
+            width="100%"
+            poster="https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80"
+            preload="metadata"
+          >
+            <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4" />
+            <source src="https://www.w3schools.com/html/mov_bbb.ogg" type="video/ogg" />
+            Browser Anda tidak mendukung elemen video.
+          </video>
+          <div class="video-overlay" id="videoOverlay">
+            <div class="play-btn" id="playBtn">▶</div>
+          </div>
+          <!-- Glitch corners -->
+          <div class="corner tl"></div>
+          <div class="corner tr"></div>
+          <div class="corner bl"></div>
+          <div class="corner br"></div>
+        </div>
+ 
+        <div class="media-info">
+          <div class="info-row">
+            <span class="info-label">FORMAT</span>
+            <span class="info-val">MP4 / OGG / WEBM</span>
+          </div>
+          <div class="info-row">
+            <span class="info-label">ATRIBUT</span>
+            <span class="info-val">controls · poster · preload</span>
+          </div>
+          <div class="info-row">
+            <span class="info-label">TAG HTML</span>
+            <span class="info-val code">&lt;video&gt; &lt;source&gt;</span>
+          </div>
+        </div>
+      </div>
+    </section>
+ 
+    <!-- ===== AUDIO SECTION ===== -->
+    <section class="media-section" id="sec-audio">
+      <div class="section-label">
+        <span class="label-num">02</span>
+        <span class="label-title">// AUDIO_SIGNAL</span>
+      </div>
+ 
+      <div class="card card-audio">
+        <div class="card-header">
+          <span class="card-icon">♪</span>
+          <span class="card-title">FREQUENCY BROADCAST</span>
+          <span class="card-tag">MP3 / WAV</span>
+        </div>
+ 
+        <!-- Custom visualizer bar -->
+        <div class="visualizer" id="visualizer">
+          <div class="bar-wrap">
+            <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+            <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+            <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+            <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+            <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+            <span class="bar"></span>
+          </div>
+        </div>
+ 
+        <div class="audio-wrapper">
+          <audio
+            id="mainAudio"
+            controls
+            preload="none"
+          >
+            <source src="https://www.w3schools.com/html/horse.mp3" type="audio/mpeg" />
+            <source src="https://www.w3schools.com/html/horse.ogg" type="audio/ogg" />
+            Browser Anda tidak mendukung elemen audio.
+          </audio>
+        </div>
+ 
+        <div class="media-info">
+          <div class="info-row">
+            <span class="info-label">FORMAT</span>
+            <span class="info-val">MP3 / OGG / WAV</span>
+          </div>
+          <div class="info-row">
+            <span class="info-label">ATRIBUT</span>
+            <span class="info-val">controls · preload · loop</span>
+          </div>
+          <div class="info-row">
+            <span class="info-label">TAG HTML</span>
+            <span class="info-val code">&lt;audio&gt; &lt;source&gt;</span>
+          </div>
+        </div>
+      </div>
+    </section>
+ 
+    <!-- ===== GAMBAR SECTION ===== -->
+    <section class="media-section" id="sec-gambar">
+      <div class="section-label">
+        <span class="label-num">03</span>
+        <span class="label-title">// IMAGE_MATRIX</span>
+      </div>
+ 
+      <div class="images-grid">
+ 
+        <!-- Gambar 1 -->
+        <div class="card card-image" id="imgCard1">
+          <div class="card-header">
+            <span class="card-icon">◈</span>
+            <span class="card-title">NODE_01 — CIRCUIT</span>
+            <span class="card-tag">JPG</span>
+          </div>
+          <div class="img-wrapper">
+            <img
+              id="img1"
+              src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=600&q=80"
+              alt="Circuit board digital technology"
+            />
+            <div class="img-glitch"></div>
+            <div class="img-label">UNIT::CIRCUIT_BOARD</div>
+          </div>
+          <div class="media-info">
+            <div class="info-row">
+              <span class="info-label">ATRIBUT</span>
+              <span class="info-val">src · alt · width</span>
+            </div>
+            <div class="info-row">
+              <span class="info-label">TAG HTML</span>
+              <span class="info-val code">&lt;img /&gt;</span>
+            </div>
+          </div>
+        </div>
+ 
+        <!-- Gambar 2 (Responsive dengan <picture>) -->
+        <div class="card card-image" id="imgCard2">
+          <div class="card-header">
+            <span class="card-icon">◈</span>
+            <span class="card-title">NODE_02 — NEON CITY</span>
+            <span class="card-tag">RESPONSIVE</span>
+          </div>
+          <div class="img-wrapper">
+            <picture>
+              <source
+                media="(max-width: 600px)"
+                srcset="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&q=80"
+              />
+              <source
+                media="(max-width: 1200px)"
+                srcset="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80"
+              />
+              <img
+                id="img2"
+                src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80"
+                alt="Neon city cyberpunk digital art"
+              />
+            </picture>
+            <div class="img-glitch"></div>
+            <div class="img-label">UNIT::NEON_CITY</div>
+          </div>
+          <div class="media-info">
+            <div class="info-row">
+              <span class="info-label">ATRIBUT</span>
+              <span class="info-val">srcset · media · src</span>
+            </div>
+            <div class="info-row">
+              <span class="info-label">TAG HTML</span>
+              <span class="info-val code">&lt;picture&gt; &lt;source&gt;</span>
+            </div>
+          </div>
+        </div>
+ 
+      </div>
+    </section>
+ 
+  </main>
+ 
+  <footer>
+    <div class="footer-inner">
+      <span>NEXUS DIGITAL MEDIA HUB</span>
+      <span class="sep">|</span>
+      <span>PRAKTIKUM PDW — MODUL 7</span>
+      <span class="sep">|</span>
+      <span>HTML MULTIMEDIA</span>
+    </div>
+  </footer>
+ 
+  <script src="script.js"></script>
+</body>
+</html>
